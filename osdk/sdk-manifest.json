@@ -1,0 +1,90 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-023-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic0230",
+  "ontologySha256": "a614dda63cd28c6b89ccd34f86cd30c491a7e099811d281240a101386820d60f",
+  "ontologyMetadataSha256": "2ab43df8910b15d125d9f5868e294be94ce2aaf7c7deae2e98b9016e9bf6240c",
+  "sdkTreeSha256": "2f8063748fba40ca26edee3b85acc4471f199d15caea96013aad561c8a37ecc1",
+  "fileCount": 20,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "a94429307fb8c6aa84d4de7fe33fc63fd80950eb1bc6931e3e547ac1ebf7141d"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "5cfb3a4df57a7242c845749712b4f9bc973876241db87c5f9710ef23b2ed32a0"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "18c1f5aa4832743ff0bb41b10e3857eb9e9e4673d48ea8932027c39e3740790f"
+    },
+    {
+      "path": "sdk/ontology/actions/appendAuditEntry.ts",
+      "sha256": "cf120ff20eb349c218c59babf7a720d1ecd20c8ef067673964e7bad2ac970552"
+    },
+    {
+      "path": "sdk/ontology/actions/flagSustainabilityConcern.ts",
+      "sha256": "4d13ce297a42298fc1acdfdb72394e34e95089fe1297850bafd51f32342d0c3b"
+    },
+    {
+      "path": "sdk/ontology/actions/logHarvestRecord.ts",
+      "sha256": "f878ace6be313527ec95c8293cfd008dd8e5ff1810c3ed96933109879216f08b"
+    },
+    {
+      "path": "sdk/ontology/actions/orderSupplies.ts",
+      "sha256": "9feb4120c52ea1b52e97927fa4d316c4061d9dd2444e02effa8af110ee536c0e"
+    },
+    {
+      "path": "sdk/ontology/actions/scheduleFieldOperation.ts",
+      "sha256": "43759991eb17aa14cf48a82d7af55f36be74044151342fbd71500c7dcc84413f"
+    },
+    {
+      "path": "sdk/ontology/actions/verifySiteQuota.ts",
+      "sha256": "3d2dc0b6dc65b9e50285278c229d371c71e8d7a1e4a56e171a9955a858a6f7fc"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "371cca6c9354c8d1685b6935437d5c359c74bf53c9d4f760ee7c6dc4ce11967b"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "450ca4a631a370fd3e4685001b0b20f71d7d9602e2ed9d91103c84db7b213289"
+    },
+    {
+      "path": "sdk/ontology/objects/AuditLedgerEntry.ts",
+      "sha256": "98b6990ec701ba10c2b1a0fc2a95e067a32ad92f9f24780aece594ef926fece4"
+    },
+    {
+      "path": "sdk/ontology/objects/FieldOperation.ts",
+      "sha256": "34a3fc9e4f464091f5899e5275444665d3ebeb1238a39d0f6bc5353a95fdfd82"
+    },
+    {
+      "path": "sdk/ontology/objects/GatheringSite.ts",
+      "sha256": "775718845e9ac8ffac140934b78b8f7777712646b2054f9c69375f3328ec707e"
+    },
+    {
+      "path": "sdk/ontology/objects/HarvestRecord.ts",
+      "sha256": "ff895a9b26e2f54e3139ca7d35c37b582e33ecbab488a53b605227da004b9473"
+    },
+    {
+      "path": "sdk/ontology/objects/SupplyOrder.ts",
+      "sha256": "60b06934aab04bcf4b24a275bd12abf3b847a04b26091227ad6af8a9c04c2b48"
+    },
+    {
+      "path": "sdk/ontology/objects/SustainabilityConcern.ts",
+      "sha256": "37ee67ebeabb2570570893021adf9357c9f3715c5b4b8e94c7db17b2321bd350"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
